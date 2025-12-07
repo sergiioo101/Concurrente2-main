@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: concurrency-benchmark
+  main:
+    web-application-type: none
+
+benchmark:
+  # Placeholders for thread pool sizing; values may be tuned later
+  executor:
+    fixedPoolSize: 8
+    queueCapacity: 100
+  async:
+    corePoolSize: 8
+    maxPoolSize: 16
+    queueCapacity: 100
+
+management:
+  endpoints:
+    enabled-by-default: false
+
+
